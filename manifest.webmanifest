@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "Animal Fight",
+  "short_name": "Animal Fight",
+  "description": "A funny cartoon boxing game with cows and kangaroos.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#1a1330",
+  "theme_color": "#1a1330",
+  "categories": ["games"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
