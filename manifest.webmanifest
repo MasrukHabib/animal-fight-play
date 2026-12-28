@@ -2,7 +2,7 @@
   "id": "./",
   "name": "Animal Fight",
   "short_name": "Animal Fight",
-  "description": "A funny cartoon boxing game with cows and kangaroos.",
+  "description": "A funny cartoon boxing game with seven funny animals.",
   "start_url": "./",
   "scope": "./",
   "display": "fullscreen",
